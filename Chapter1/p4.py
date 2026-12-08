@@ -5,6 +5,7 @@ import os
 #Specify the directory you want to list
 directory_path = "C:/Users/sheet/OneDrive/Desktop/CODING"
 
+
 '''
 directory_path = r"C:\Users\sheet\OneDrive\Desktop\CODING\Chapter1"
 
@@ -22,10 +23,10 @@ for item in contents:
 
 #============================================================================
 
-#we can also use this 
+'''we can also use this :
 
-# import os 
+import os 
 
-# directory_path=os.path.dirname(__file__)
-# for item in os.listdir(directory_path):
-#     print(item)
+directory_path=os.path.dirname(__file__)
+for item in os.listdir(directory_path):
+    print(item)'''
