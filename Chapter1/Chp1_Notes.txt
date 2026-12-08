@@ -1,0 +1,228 @@
+PYTHON PROGRAMMING HANDBOOK
+CHAPTER 01 - INTRODUCTION, MODULES, COMMENTS & PIP
+==================================================
+
+1. WHAT IS PROGRAMMING?
+--------------------------------------------------
+Programming is the process of giving instructions to a computer to perform tasks, solve problems and automate work.
+
+Just like we use Hindi or English to communicate with each other, we use programming languages like Python to communicate with computers.
+
+
+2. WHAT IS PYTHON?
+--------------------------------------------------
+Python is a high-level, general-purpose, interpreted programming language. Its simple English-like syntax makes it easy to read, write and understand.
+
+Applications:
+- Web Development
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Automation
+- Software Development
+
+
+3. FEATURES OF PYTHON
+--------------------------------------------------
+- Easy to learn and beginner-friendly.
+- Free and open-source.
+- Works on Windows, Linux and macOS.
+- Large collection of libraries and modules.
+- Widely used in modern technologies.
+
+
+4. PYTHON INSTALLATION
+--------------------------------------------------
+Step 1: Visit python.org.
+Step 2: Download Python for your operating system.
+Step 3: Enable "Add Python to PATH".
+Step 4: Complete the installation.
+Step 5: Verify the installation.
+
+Command:
+python --version
+
+
+5. FIRST PYTHON PROGRAM
+--------------------------------------------------
+Create a file named hello.py.
+
+Code:
+print("Hello World")
+
+Output:
+Hello World
+
+print() is a built-in function used to display output.
+
+Execution command:
+python hello.py
+
+
+6. MODULES
+--------------------------------------------------
+A module is a file containing Python code, such as functions, variables and classes, which can be imported and reused in another program.
+
+Example:
+
+import math
+print(math.sqrt(25))
+
+Output:
+5.0
+
+Purpose: Modules promote code reusability and reduce programming effort.
+
+
+7. TYPES OF MODULES
+--------------------------------------------------
+a) Built-in/Standard Library Modules:
+These modules are provided with Python and do not require additional installation.
+
+Examples: os, random, math.
+
+b) External Modules:
+These modules are installed separately, usually using pip.
+
+Examples: flask, tensorflow, pandas.
+
+
+8. PIP
+--------------------------------------------------
+Pip is the package installer for Python. It is used to install, update and uninstall external Python packages.
+
+Important Commands:
+
+pip --version
+Purpose: Check pip version.
+
+pip install flask
+Purpose: Install Flask.
+
+pip uninstall flask
+Purpose: Uninstall Flask.
+
+pip list
+Purpose: Display installed packages.
+
+pip install --upgrade flask
+Purpose: Update Flask.
+
+
+9. PYTHON AS A CALCULATOR - REPL
+--------------------------------------------------
+REPL stands for Read Evaluate Print Loop.
+
+It allows users to execute Python instructions directly in the terminal without creating a Python file.
+
+Command:
+python
+
+Example:
+
+>>> 5 + 5
+10
+
+>>> 10 * 5
+50
+
+>>> 20 / 4
+5.0
+
+>>> 2 ** 3
+8
+
+Working of REPL:
+
+Read     - Reads user input.
+Evaluate - Executes the instruction.
+Print    - Displays the result.
+Loop     - Repeats the process.
+
+To exit REPL:
+exit()
+
+
+10. COMMENTS
+--------------------------------------------------
+Comments are used to explain code, improve readability and add notes. Python does not execute actual comments.
+
+a) Single-Line Comments:
+
+A single-line comment starts with the # symbol.
+
+Example:
+
+# This is a single-line comment
+print("Hello World")
+
+
+b) Multiline Comments:
+
+Multiple # symbols can be used to write multiline comments.
+
+Example:
+
+# This is a
+# multiline
+# comment
+
+Triple quotes are also commonly used for multiline explanatory text.
+
+Example:
+
+"""
+This is an example
+of multiline text.
+"""
+
+Note: Triple quotes technically create multiline strings, not actual comments.
+
+
+==================================================
+CHAPTER 01 - PRACTICE SET
+==================================================
+
+1. Write a program to print the Twinkle Twinkle Little Star poem in Python.
+
+2. Use REPL and print the multiplication table of 5.
+
+3. Install an external module and use it to perform an operation of your interest.
+
+4. Write a Python program to print the contents of a directory using the os module. Search online for the function which does that.
+
+5. Label the program written in problem 4 with comments.
+
+
+==================================================
+IMPORTANT FULL FORMS
+==================================================
+
+REPL - Read Evaluate Print Loop
+PIP  - Pip Installs Packages
+OS   - Operating System
+AI   - Artificial Intelligence
+ML   - Machine Learning
+IDE  - Integrated Development Environment
+CLI  - Command Line Interface
+
+
+==================================================
+QUICK REVISION
+==================================================
+
+Programming   : Giving instructions to a computer.
+Python        : High-level programming language.
+print()       : Displays output.
+Module        : Reusable Python code.
+import        : Imports a module.
+Pip           : Python package installer.
+REPL          : Interactive Python environment.
+#             : Single-line comment.
+Triple quotes : Multiline strings.
+os.listdir()  : Lists directory contents.
+os.getcwd()   : Returns current working directory.
+
+==================================================
+END OF CHAPTER 01
+==================================================
