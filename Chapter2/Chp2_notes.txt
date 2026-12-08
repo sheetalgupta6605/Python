@@ -1,0 +1,663 @@
+PYTHON PROGRAMMING HANDBOOK
+CHAPTER 02 - VARIABLES AND DATA TYPES
+==================================================
+
+1. VARIABLES
+--------------------------------------------------
+A variable is a name that refers to a value stored in memory.
+
+Variables are used to store and access data in a program.
+
+Example:
+
+a = 30
+b = "harry"
+c = 71.22
+
+Here:
+a stores an integer value.
+b stores a string value.
+c stores a floating-point value.
+
+
+2. VARIABLES, KEYWORDS AND IDENTIFIERS
+--------------------------------------------------
+a) Variables:
+Variables are containers used to store values.
+
+Example:
+age = 20
+name = "Harry"
+
+b) Keywords:
+Keywords are reserved words in Python that have predefined meanings.
+
+Examples:
+if, else, for, while, True, False, None, def, class.
+
+Keywords cannot be used as variable names.
+
+c) Identifiers:
+Identifiers are names given to variables, functions, classes and other programming elements.
+
+Example:
+student_name = "Harry"
+
+Here, student_name is an identifier.
+
+
+3. DATA TYPES
+--------------------------------------------------
+A data type defines the type of value stored in a variable.
+
+Basic data types in Python:
+
+1. Integer (int)
+2. Floating-point number (float)
+3. String (str)
+4. Boolean (bool)
+5. NoneType
+
+
+a) INTEGER (int)
+--------------------------------------------------
+Integers are whole numbers without decimal points.
+
+Example:
+a = 71
+b = -20
+c = 0
+
+
+b) FLOATING-POINT NUMBER (float)
+--------------------------------------------------
+Floating-point numbers are numbers containing decimal points.
+
+Example:
+a = 88.44
+b = 71.22
+c = -5.5
+
+
+c) STRING (str)
+--------------------------------------------------
+A string is a sequence of characters enclosed within single or double quotes.
+
+Example:
+name = "Harry"
+city = 'Ropar'
+
+
+d) BOOLEAN (bool)
+--------------------------------------------------
+Boolean represents one of two logical values: True or False.
+
+Example:
+a = True
+b = False
+
+Note: True and False must begin with capital letters.
+
+
+e) NONE (NoneType)
+--------------------------------------------------
+None represents the absence of a value.
+
+Example:
+a = None
+
+Note: None is different from 0, False and an empty string.
+
+
+4. DYNAMIC TYPING
+--------------------------------------------------
+Python automatically identifies the data type of a variable based on its assigned value.
+
+This feature is known as dynamic typing.
+
+Example:
+
+a = 71         # int
+b = 88.44      # float
+name = "harry" # str
+status = True  # bool
+result = None  # NoneType
+
+Python does not require explicit data type declarations.
+
+A variable can also refer to values of different types.
+
+Example:
+
+a = 10
+a = "Hello"
+
+
+5. TYPE() FUNCTION
+--------------------------------------------------
+The type() function is used to identify the data type of a value or variable.
+
+Example:
+
+a = 71
+b = 88.44
+name = "harry"
+status = True
+result = None
+
+print(type(a))
+print(type(b))
+print(type(name))
+print(type(status))
+print(type(result))
+
+Output:
+
+<class 'int'>
+<class 'float'>
+<class 'str'>
+<class 'bool'>
+<class 'NoneType'>
+
+
+6. RULES FOR CHOOSING AN IDENTIFIER
+--------------------------------------------------
+1. A variable name can contain alphabets, digits and underscores.
+
+2. A variable name must start with an alphabet or an underscore.
+
+3. A variable name cannot start with a digit.
+
+4. A variable name cannot contain spaces.
+
+5. Special characters such as @, $, %, and # are not allowed.
+
+6. Python keywords cannot be used as variable names.
+
+7. Variable names are case-sensitive.
+
+Example:
+
+name = "Harry"
+Name = "Python"
+
+Here, name and Name are different variables.
+
+
+7. VALID AND INVALID IDENTIFIERS
+--------------------------------------------------
+Valid Identifiers:
+
+name
+student_name
+age1
+_marks
+totalMarks
+student123
+
+Invalid Identifiers:
+
+1name        - Starts with a digit.
+student name - Contains a space.
+student-name - Contains a hyphen.
+@name        - Contains a special character.
+class        - Reserved keyword.
+for          - Reserved keyword.
+
+
+8. VARIABLE NAMING CONVENTIONS
+--------------------------------------------------
+Use meaningful and descriptive variable names.
+
+Example:
+
+student_name = "Harry"
+total_marks = 450
+is_passed = True
+
+Snake Case:
+student_name
+
+Camel Case:
+studentName
+
+Pascal Case:
+StudentName
+
+Note: Snake case is generally recommended for Python variables and functions. Pascal case is generally used for class names.
+
+
+==================================================
+QUICK REVISION
+==================================================
+
+Variable   : Name that refers to a stored value.
+Keyword    : Reserved word in Python.
+Identifier : Name of a variable, function or class.
+int        : Whole number.
+float      : Decimal number.
+str        : Sequence of characters.
+bool       : True or False.
+None       : Absence of a value.
+type()     : Identifies the data type.
+Dynamic Typing : Automatic determination of value types.
+Case-sensitive : Uppercase and lowercase names differ.
+
+==================================================
+
+==================================================
+CHAPTER 02 - VARIABLES AND DATA TYPES (PART 2)
+==================================================
+
+9. OPERATORS IN PYTHON
+--------------------------------------------------
+Operators are special symbols or keywords used to perform operations on variables and values.
+
+The four common types of operators are:
+
+1. Arithmetic Operators
+2. Assignment Operators
+3. Comparison Operators
+4. Logical Operators
+
+
+a) ARITHMETIC OPERATORS
+--------------------------------------------------
+Arithmetic operators are used to perform mathematical calculations.
+
+Operator    Meaning
++           Addition
+-           Subtraction
+*           Multiplication
+/           Division
+//          Floor Division
+%           Modulus (Remainder)
+**          Exponentiation (Power)
+
+Example:
+
+a = 10
+b = 3
+
+print(a + b)   # 13
+print(a - b)   # 7
+print(a * b)   # 30
+print(a / b)   # 3.3333333333333335
+print(a // b)  # 3
+print(a % b)   # 1
+print(a ** b)  # 1000
+
+Difference between / and //:
+
+/  : Returns the division result as a float.
+// : Returns the floor of the division result.
+
+
+b) ASSIGNMENT OPERATORS
+--------------------------------------------------
+Assignment operators are used to assign or update the value of a variable.
+
+Operator    Example     Equivalent
+=           a = 10      a = 10
++=          a += 5      a = a + 5
+-=          a -= 5      a = a - 5
+*=          a *= 5      a = a * 5
+/=          a /= 5      a = a / 5
+//=         a //= 5     a = a // 5
+%=          a %= 5      a = a % 5
+**=         a **= 5     a = a ** 5
+
+Example:
+
+a = 10
+a += 5
+print(a)
+
+Output:
+15
+
+
+c) COMPARISON OPERATORS
+--------------------------------------------------
+Comparison operators are used to compare two values.
+
+They return a Boolean value (True or False).
+
+Operator    Meaning
+==          Equal to
+!=          Not equal to
+>           Greater than
+<           Less than
+>=          Greater than or equal to
+<=          Less than or equal to
+
+Example:
+
+a = 10
+b = 5
+
+print(a == b)  # False
+print(a != b)  # True
+print(a > b)   # True
+print(a < b)   # False
+print(a >= b)  # True
+print(a <= b)  # False
+
+Difference between = and ==:
+
+=  : Assigns a value.
+== : Compares two values.
+
+
+d) LOGICAL OPERATORS
+--------------------------------------------------
+Logical operators are used to combine or reverse conditions.
+
+Operator    Meaning
+and         True if both conditions are True.
+or          True if at least one condition is True.
+not         Reverses the Boolean value.
+
+Example:
+
+a = True
+b = False
+
+print(a and b)  # False
+print(a or b)   # True
+print(not a)    # False
+print(not b)    # True
+
+Truth Table of AND and OR:
+
+A       B       A and B    A or B
+True    True    True       True
+True    False   False      True
+False   True    False      True
+False   False   False      False
+
+Truth Table of NOT:
+
+A       not A
+True    False
+False   True
+
+
+10. TYPE() FUNCTION
+--------------------------------------------------
+The type() function is used to identify the data type of a given variable or value.
+
+Syntax:
+type(variable)
+
+Example:
+
+a = 31
+b = "31"
+c = 31.5
+
+print(type(a))
+print(type(b))
+print(type(c))
+
+Output:
+
+<class 'int'>
+<class 'str'>
+<class 'float'>
+
+Note:
+"31" is a string literal.
+31 is an integer literal.
+31.5 is a floating-point literal.
+
+A literal is a fixed value written directly in a program.
+
+
+11. TYPECASTING
+--------------------------------------------------
+Typecasting is the process of converting one data type into another data type.
+
+Common Typecasting Functions:
+
+Function    Purpose
+int()       Converts a value into an integer.
+float()     Converts a value into a float.
+str()       Converts a value into a string.
+bool()      Converts a value into a Boolean.
+
+
+a) INTEGER TO STRING
+
+a = 31
+b = str(a)
+
+print(b)
+print(type(b))
+
+Output:
+31
+<class 'str'>
+
+
+b) STRING TO INTEGER
+
+a = "32"
+b = int(a)
+
+print(b)
+print(type(b))
+
+Output:
+32
+<class 'int'>
+
+
+c) INTEGER TO FLOAT
+
+a = 32
+b = float(a)
+
+print(b)
+print(type(b))
+
+Output:
+32.0
+<class 'float'>
+
+
+d) FLOAT TO INTEGER
+
+a = 32.75
+b = int(a)
+
+print(b)
+
+Output:
+32
+
+Note: int() removes the fractional part. It does not round the number.
+
+
+e) INVALID TYPECASTING
+
+a = "Harry"
+b = int(a)
+
+Output:
+ValueError
+
+Reason: A non-numeric string cannot be directly converted into an integer.
+
+
+12. INPUT() FUNCTION
+--------------------------------------------------
+The input() function is used to accept input from the user through the keyboard.
+
+Syntax:
+
+variable = input("Enter something: ")
+
+Example:
+
+name = input("Enter your name: ")
+print(name)
+
+Input:
+Enter your name: Harry
+
+Output:
+Harry
+
+Important:
+The input() function always returns a string, even when the user enters a number.
+
+
+a) CHECKING THE TYPE OF USER INPUT
+
+a = input("Enter a number: ")
+print(type(a))
+
+Input:
+Enter a number: 25
+
+Output:
+<class 'str'>
+
+
+b) TAKING INTEGER INPUT
+
+a = int(input("Enter a number: "))
+print(type(a))
+
+Input:
+Enter a number: 25
+
+Output:
+<class 'int'>
+
+
+c) TAKING FLOAT INPUT
+
+a = float(input("Enter a number: "))
+print(type(a))
+
+Input:
+Enter a number: 25.5
+
+Output:
+<class 'float'>
+
+
+d) ADDITION USING INPUT()
+
+Without Typecasting:
+
+a = input("Enter first number: ")
+b = input("Enter second number: ")
+
+print(a + b)
+
+Input:
+10
+20
+
+Output:
+1020
+
+Reason: Both values are strings, so + performs string concatenation.
+
+
+With Typecasting:
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+print(a + b)
+
+Input:
+10
+20
+
+Output:
+30
+
+Reason: Both values are converted into integers, so + performs mathematical addition.
+
+
+==================================================
+CHAPTER 02 - PRACTICE SET
+==================================================
+
+1. Write a Python program to add two numbers.
+
+2. Write a Python program to find the remainder when a number is divided by z.
+
+3. Check the type of variable assigned using the input() function.
+
+4. Use a comparison operator to find whether variable a is greater than variable b or not.
+
+   Take a = 34 and b = 80.
+
+5. Write a Python program to find the average of two numbers entered by the user.
+
+6. Write a Python program to calculate the square of a number entered by the user.
+
+
+==================================================
+IMPORTANT POINTS
+==================================================
+
+1. Python automatically identifies data types.
+
+2. The type() function identifies the data type.
+
+3. Typecasting converts one data type into another.
+
+4. The input() function always returns a string.
+
+5. The int() function converts a valid value into an integer.
+
+6. Comparison operators return True or False.
+
+7. The % operator returns the remainder.
+
+8. The ** operator is used to calculate powers.
+
+9. The // operator performs floor division.
+
+10. The = operator assigns a value, whereas == compares values.
+
+11. Logical operators are and, or and not.
+
+12. The + operator performs addition for numbers and concatenation for strings.
+
+
+==================================================
+QUICK REVISION
+==================================================
+
+Operator       : Performs an operation.
+Arithmetic     : Mathematical calculations.
+Assignment     : Assigns or updates values.
+Comparison     : Compares two values.
+Logical        : Combines or reverses conditions.
+type()         : Identifies the data type.
+Typecasting    : Converts one data type into another.
+Literal        : Fixed value written in a program.
+input()        : Accepts user input as a string.
+int()          : Converts into an integer.
+float()        : Converts into a float.
+str()          : Converts into a string.
+bool()         : Converts into a Boolean.
+Concatenation  : Joining strings.
+%              : Remainder.
+**             : Power.
+//             : Floor division.
+=              : Assignment.
+==             : Equality comparison.
+
+
+==================================================
+END OF CHAPTER 02
+==================================================
