@@ -1,0 +1,325 @@
+PYTHON PROGRAMMING HANDBOOK
+CHAPTER 03 - STRINGS
+==================================================
+
+1. STRINGS
+--------------------------------------------------
+A string is a sequence of characters enclosed in quotes.
+String is a data type (str) in Python.
+
+Three ways to declare a string:
+
+a = 'harry'      # Single quotes
+b = "harry"      # Double quotes
+c = '''harry'''  # Triple quotes
+
+Note: Strings are immutable, meaning their individual
+characters cannot be changed after creation.
+
+
+2. STRING INDEXING
+--------------------------------------------------
+Indexing is used to access individual characters.
+
+Positive indexing starts from 0.
+Negative indexing starts from -1.
+
+String:          H   A   R   R   Y
+Positive Index:  0   1   2   3   4
+Negative Index: -5  -4  -3  -2  -1
+
+Example:
+
+name = "Harry"
+
+print(name[0])   # H
+print(name[2])   # r
+print(name[-1])  # y
+print(name[-5])  # H
+
+
+3. STRING SLICING
+--------------------------------------------------
+String slicing is used to extract a portion of a string.
+
+Syntax:
+string[start:end]
+
+start : Starting index (included).
+end   : Ending index (excluded).
+
+Example:
+
+name = "Harry"
+
+print(name[0:3])   # Har
+print(name[1:4])   # arr
+print(name[:3])    # Har 
+(where nothing writes, then means 0 , it same as [0:3])
+
+print(name[2:])    # rry 
+(where nothing writes, then means length, it same as [2:4])
+
+print(name[:])     # Harry ( 0 -> length , it same as [0:4])
+
+print(name[-4:-1]) # arr ( from negative we also can convert it into positive , eg. [1:4] )
+
+
+4. SLICING WITH SKIP VALUE
+--------------------------------------------------
+A skip value (step) determines the interval between
+selected characters.
+
+Syntax:
+string[start:end:step]
+
+Example:
+
+word = "amazing"
+
+print(word[1:6:2])  # mzn
+print(word[0:7:2])  # aaig
+print(word[-7:-1])  # amazin
+print(word[:7])     # amazing
+print(word[0:])     # amazing
+print(word[::-1])   # gnizama
+
+Note: [::-1] reverses a string.
+
+
+5. STRING FUNCTIONS AND METHODS
+--------------------------------------------------
+
+a) len()
+Returns the total number of characters.
+
+name = "harry"
+print(len(name))  # 5
+
+
+b) endswith()
+Checks whether a string ends with specified text.
+
+name = "harry"
+print(name.endswith("rry"))  # True
+
+
+c) count()
+Counts the occurrences of specified text.
+
+name = "harry"
+print(name.count("r"))  # 2
+
+
+d) capitalize()
+Capitalizes the first character and lowercases the rest.
+
+name = "harry"
+print(name.capitalize())  # Harry
+
+
+e) find()
+Returns the index of the first occurrence of specified text.
+Returns -1 if the text is not found.
+
+name = "harry"
+print(name.find("rr"))  # 2
+print(name.find("z"))   # -1
+
+-> find() vs index()
+--------------------------------------------------
+Both return the index of the first occurrence
+of a specified substring.
+
+find()  : Returns -1 if substring is not found.
+index() : Raises ValueError if substring is not found.
+
+Example:
+name = "harry"
+
+name.find("r")  # 2
+name.index("r") # 2
+name.find("z")  # -1
+name.index("z") # ValueError
+
+f) replace()
+Replaces specified text with new text.
+
+Syntax:
+string.replace(old, new)
+
+name = "harry"
+print(name.replace("r", "l"))  # hally
+
+Note: String methods do not modify the original string.
+
+
+6. ADDITIONAL IMPORTANT STRING METHODS
+--------------------------------------------------
+
+upper()      : Converts into uppercase.
+lower()      : Converts into lowercase.
+title()      : Capitalizes each word.
+strip()      : Removes leading and trailing whitespace.
+startswith() : Checks the beginning of a string.
+
+Example:
+
+name = "hello world"
+
+print(name.upper())             # HELLO WORLD
+print(name.lower())             # hello world
+print(name.title())             # Hello World
+print(name.startswith("hello")) # True
+
+text = "  Python  "
+print(text.strip())             # Python
+
+
+7. ESCAPE SEQUENCE CHARACTERS
+--------------------------------------------------
+Escape sequences begin with a backslash (\) and represent
+special characters inside strings.
+
+Sequence     Purpose
+\n           New line
+\t           Horizontal tab
+\\           Backslash
+\'           Single quote
+\"           Double quote
+\r           Carriage return
+\b           Backspace
+
+Example:
+
+print("Hello\nWorld")
+
+Output:
+Hello
+World
+
+Example:
+
+print("Hello\tWorld")
+
+Output:
+Hello   World
+
+Example:
+
+print("She said, \"Hello\"")
+
+Output:
+She said, "Hello"
+
+
+8. F-STRINGS (FORMATTED STRING LITERALS)
+--------------------------------------------------
+F-strings are used to insert variables and expressions
+directly inside a string.
+
+Introduced in Python 3.6.
+
+Syntax:
+f"Text {variable}"
+
+Example 1: Using variables
+
+name = "Sheetal"
+age = 20
+
+print(f"My name is {name} and I am {age} years old.")
+
+Example 2: Using expressions
+
+a = 10
+b = 20
+
+print(f"Sum = {a + b}")
+
+Output:
+Sum = 30
+
+Example 3: Using string methods
+
+name = "sheetal"
+
+print(f"Hello {name.capitalize()}")
+
+Output:
+Hello Sheetal
+
+Example 4: Formatting decimal values
+
+price = 45.6789
+
+print(f"Price = {price:.2f}")
+
+Output:
+Price = 45.68
+
+Advantages:
+- Easy to read and write.
+- Reduces string concatenation.
+- Supports variables, expressions and methods.
+- Supports number formatting.
+
+Note:
+- Prefix the string with f or F.
+- Place variables or expressions inside curly braces {}.
+--------------------------------------------------
+
+==================================================
+CHAPTER 03 - PRACTICE SET
+==================================================
+
+Q1. Write a Python program to display a user-entered
+    name followed by Good Afternoon using input().
+
+Q2. Write a program to fill the following letter
+    template with a name and date.
+
+letter = '''
+Dear <|Name|>,
+You are selected!
+<|Date|>
+'''
+
+Q3. Write a program to detect double spaces in a string.
+
+Q4. Replace the double spaces from problem 3 with
+    single spaces.
+
+Q5. Format the following letter using escape sequence
+    characters.
+
+letter = "Dear Harry, this python course is nice. Thanks!"
+
+
+==================================================
+QUICK REVISION
+==================================================
+
+String       : Sequence of characters.
+Indexing     : Accessing individual characters.
+Slicing      : Extracting a portion of a string.
+Skip Value   : Interval between selected characters.
+Immutable    : Cannot be modified directly.
+len()        : Returns string length.
+endswith()   : Checks ending text.
+startswith() : Checks starting text.
+count()      : Counts occurrences.
+capitalize() : Capitalizes the first character.
+find()       : Returns first matching index or -1.
+replace()    : Replaces specified text.
+upper()      : Converts to uppercase.
+lower()      : Converts to lowercase.
+title()      : Capitalizes each word.
+strip()      : Removes surrounding whitespace.
+[::-1]       : Reverses a string.
+\n           : New line.
+\t           : Tab.
+
+==================================================
+END OF CHAPTER 03
+==================================================
