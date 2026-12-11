@@ -1,0 +1,468 @@
+PYTHON PROGRAMMING HANDBOOK
+CHAPTER 04 - LISTS AND TUPLES
+==================================================
+
+1. LISTS IN PYTHON
+--------------------------------------------------
+A list is an ordered collection of elements that can
+store values of different data types.
+
+Lists are created using square brackets [].
+
+Example:
+
+a = [10, 20, 30, 40]
+b = ["Apple", "Mango", "Banana"]
+c = [10, "Harry", 3.14, True]
+d = []  # Empty list
+
+Properties of Lists:
+- Ordered
+- Mutable (can be modified)
+- Allows duplicate values
+- Supports different data types
+- Supports indexing and slicing
+
+
+2. LIST INDEXING
+--------------------------------------------------
+List indexing is used to access individual elements.
+
+Positive indexing starts from 0.
+Negative indexing starts from -1.
+
+List:            10   20   30   40   50
+Positive Index:   0    1    2    3    4
+Negative Index:  -5   -4   -3   -2   -1
+
+Example:
+
+a = [10, 20, 30, 40, 50]
+
+print(a[0])   # 10
+print(a[2])   # 30
+print(a[-1])  # 50
+print(a[-2])  # 40
+
+
+3. LIST MUTABILITY
+--------------------------------------------------
+Unlike strings, lists can be modified directly.
+
+Example:
+
+a = [10, 20, 30]
+
+a[1] = 100
+
+print(a)  # [10, 100, 30]
+
+
+4. LIST SLICING
+--------------------------------------------------
+List slicing is used to extract a portion of a list.
+
+Syntax:
+list[start:end:step]
+
+start : Included
+end   : Excluded
+step  : Interval between elements
+
+Example:
+
+a = [10, 20, 30, 40, 50]
+
+print(a[0:3])   # [10, 20, 30]
+print(a[1:4])   # [20, 30, 40]
+print(a[:3])    # [10, 20, 30]
+print(a[2:])    # [30, 40, 50]
+print(a[::2])   # [10, 30, 50]
+print(a[::-1])  # [50, 40, 30, 20, 10]
+
+
+5. LIST METHODS
+--------------------------------------------------
+
+a) sort()
+Sorts the original list in ascending order.
+
+a = [1, 8, 7, 2, 21, 15]
+a.sort()
+print(a)  # [1, 2, 7, 8, 15, 21]
+
+Descending order:
+
+a.sort(reverse=True)
+print(a)  # [21, 15, 8, 7, 2, 1]
+
+
+b) reverse()
+Reverses the current order of elements.
+
+a = [1, 8, 7, 2, 21, 15]
+a.reverse()
+print(a)  # [15, 21, 2, 7, 8, 1]
+
+
+c) append()
+Adds one element at the end of the list.
+
+a = [10, 20, 30]
+a.append(40)
+print(a)  # [10, 20, 30, 40]
+
+
+d) insert()
+Inserts an element at a specified index.
+
+Syntax:
+list.insert(index, value)
+
+a = [10, 20, 30]
+a.insert(1, 50)
+print(a)  # [10, 50, 20, 30]
+
+
+e) pop()
+Removes and returns an element at a specified index.
+
+a = [10, 20, 30, 40]
+
+value = a.pop(2)
+
+print(value)  # 30
+print(a)      # [10, 20, 40]
+
+Note: pop() without an index removes the last element.
+
+
+f) remove()
+Removes the first occurrence of a specified value.
+
+a = [10, 20, 30, 20]
+a.remove(20)
+print(a)  # [10, 30, 20]
+
+Note: Raises ValueError if the value does not exist.
+
+
+6. ADDITIONAL IMPORTANT LIST METHODS
+--------------------------------------------------
+
+a) extend()
+Adds all elements of another iterable to the list.
+
+a = [10, 20]
+a.extend([30, 40])
+print(a)  # [10, 20, 30, 40]
+
+
+b) count()
+Counts occurrences of a specified element.
+
+a = [10, 20, 10, 30]
+print(a.count(10))  # 2
+
+
+c) index()
+Returns the index of the first matching element.
+
+a = [10, 20, 30]
+print(a.index(20))  # 1
+
+Note: Raises ValueError if the element is not found.
+
+
+d) clear()
+Removes all elements from the list.
+
+a = [10, 20, 30]
+a.clear()
+print(a)  # []
+
+
+e) copy()
+Creates a shallow copy of the list.
+
+a = [10, 20, 30]
+b = a.copy()
+
+print(b)  # [10, 20, 30]
+
+
+7. BUILT-IN FUNCTIONS FOR LISTS
+--------------------------------------------------
+
+a = [10, 20, 30, 40]
+
+print(len(a))  # 4
+print(sum(a))  # 100
+print(max(a))  # 40
+print(min(a))  # 10
+
+len() : Returns number of elements.
+sum() : Returns sum of numeric elements.
+max() : Returns largest element.
+min() : Returns smallest element.
+
+
+8. IMPORTANT DIFFERENCES IN LIST METHODS
+--------------------------------------------------
+
+append() vs extend()
+
+append() adds the argument as a single element.
+extend() adds individual elements from an iterable.
+
+Example:
+
+a = [1, 2]
+a.append([3, 4])
+print(a)  # [1, 2, [3, 4]]
+
+a = [1, 2]
+a.extend([3, 4])
+print(a)  # [1, 2, 3, 4]
+
+
+pop() vs remove()
+
+pop()    : Removes an element using its index.
+remove() : Removes an element using its value.
+
+pop() returns the removed element.
+remove() returns None.
+
+
+sort() vs sorted()
+
+sort()   : Modifies the original list and returns None.
+sorted() : Returns a new sorted list.
+
+Example:
+
+a = [30, 10, 20]
+
+b = sorted(a)
+
+print(a)  # [30, 10, 20]
+print(b)  # [10, 20, 30]
+
+a.sort()
+print(a)  # [10, 20, 30]
+
+
+9. TUPLES IN PYTHON
+--------------------------------------------------
+A tuple is an ordered and immutable collection of elements.
+
+Tuples are generally created using parentheses ().
+
+Example:
+
+a = ()              # Empty tuple
+b = (1,)            # Single-element tuple
+c = (1, 7, 2)       # Multiple-element tuple
+d = (10, "Harry", True, 3.14)
+
+Properties of Tuples:
+- Ordered
+- Immutable (cannot modify individual elements)
+- Allows duplicate values
+- Supports different data types
+- Supports indexing and slicing
+
+Important:
+
+a = (10)
+print(type(a))  # int
+
+a = (10,)
+print(type(a))  # tuple
+
+A single-element tuple requires a comma.
+
+
+10. TUPLE INDEXING AND SLICING
+--------------------------------------------------
+
+a = (10, 20, 30, 40, 50)
+
+print(a[0])     # 10
+print(a[-1])    # 50
+print(a[1:4])   # (20, 30, 40)
+print(a[::2])   # (10, 30, 50)
+print(a[::-1])  # (50, 40, 30, 20, 10)
+
+
+11. TUPLE IMMUTABILITY
+--------------------------------------------------
+Tuple elements cannot be reassigned after creation.
+
+Example:
+
+a = (10, 20, 30)
+
+a[0] = 100  # TypeError
+
+However, the entire variable can be reassigned.
+
+a = (100, 20, 30)
+
+
+12. TUPLE METHODS
+--------------------------------------------------
+
+a) count()
+Returns the number of occurrences of a specified value.
+
+a = (1, 7, 2, 1, 1)
+
+print(a.count(1))  # 3
+
+
+b) index()
+Returns the index of the first matching element.
+
+a = (1, 7, 2)
+
+print(a.index(7))  # 1
+
+Note: Raises ValueError if the element is not found.
+
+Tuples have only two built-in methods:
+count() and index().
+
+
+13. BUILT-IN FUNCTIONS FOR TUPLES
+--------------------------------------------------
+
+a = (10, 20, 30, 40)
+
+print(len(a))  # 4
+print(sum(a))  # 100
+print(max(a))  # 40
+print(min(a))  # 10
+
+
+14. LIST AND TUPLE TYPECASTING
+--------------------------------------------------
+
+List to Tuple:
+
+a = [10, 20, 30]
+b = tuple(a)
+
+print(b)  # (10, 20, 30)
+
+
+Tuple to List:
+
+a = (10, 20, 30)
+b = list(a)
+
+print(b)  # [10, 20, 30]
+
+
+15. LIST VS TUPLE
+--------------------------------------------------
+
+Feature          List              Tuple
+--------------------------------------------------
+Syntax           []                ()
+Mutability       Mutable           Immutable
+Ordered          Yes               Yes
+Duplicates       Allowed           Allowed
+Indexing         Supported         Supported
+Slicing          Supported         Supported
+Methods          Many              count(), index()
+Memory           Generally more    Generally less
+Use              Changeable data   Fixed data
+--------------------------------------------------
+
+
+16. MEMBERSHIP OPERATORS
+--------------------------------------------------
+Membership operators check whether an element exists
+inside a collection.
+
+in     : Returns True if the element exists.
+not in : Returns True if the element does not exist.
+
+Example:
+
+a = [10, 20, 30]
+
+print(20 in a)      # True
+print(50 in a)      # False
+print(50 not in a)  # True
+
+Membership operators also work with tuples and strings.
+
+
+==================================================
+CHAPTER 04 - PRACTICE SET
+==================================================
+
+Q1. Accept seven fruit names from the user and store
+    them in a list.
+
+Q2. Accept the marks of six students and display
+    them in ascending order.
+
+Q3. Demonstrate that individual tuple elements
+    cannot be modified.
+
+Q4. Calculate the sum of a list containing four
+    numbers.
+
+Q5. Count the number of zeros in the following tuple:
+
+    a = (7, 0, 8, 0, 0, 9)
+
+
+==================================================
+QUICK REVISION
+==================================================
+
+List        : Ordered and mutable collection.
+Tuple       : Ordered and immutable collection.
+append()    : Adds one element at the end.
+extend()    : Adds multiple elements from an iterable.
+insert()    : Adds an element at a specified index.
+pop()       : Removes and returns an element by index.
+remove()    : Removes the first matching value.
+sort()      : Sorts the original list.
+sorted()    : Returns a new sorted list.
+reverse()   : Reverses the current order.
+count()     : Counts occurrences.
+index()     : Returns the first matching index.
+clear()     : Removes all list elements.
+copy()      : Creates a shallow copy.
+len()       : Returns number of elements.
+sum()       : Returns sum of numeric elements.
+max()       : Returns maximum element.
+min()       : Returns minimum element.
+list()      : Converts an iterable into a list.
+tuple()     : Converts an iterable into a tuple.
+in          : Checks presence of an element.
+not in      : Checks absence of an element.
+
+IMPORTANT POINTS:
+--------------------------------------------------
+- Lists are mutable; strings and tuples are immutable.
+- Indexing starts from 0.
+- Negative indexing starts from -1.
+- Slicing excludes the ending index.
+- A single-element tuple requires a comma.
+- pop() works with an index.
+- remove() works with a value.
+- Most list-modifying methods return None.
+- Tuple methods are count() and index().
+- reverse() does not necessarily sort a list.
+- Lists and tuples can store mixed data types.
+
+==================================================
+END OF CHAPTER 04
+==================================================
