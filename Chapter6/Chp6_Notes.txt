@@ -1,0 +1,280 @@
+CHAPTER 6 - CONDITIONAL EXPRESSIONS
+==================================================
+
+1. CONDITIONAL STATEMENTS
+--------------------------------------------------
+
+Conditional statements allow a program to make
+decisions based on whether a condition is True
+or False.
+
+Python conditional statements:
+- if
+- elif
+- else
+
+
+2. IF STATEMENT
+--------------------------------------------------
+
+Executes a block of code if the condition is True.
+
+age = 20
+
+if age >= 18:
+    print("Eligible")
+
+Output: Eligible
+
+
+3. IF-ELSE STATEMENT
+--------------------------------------------------
+
+if   : Executes when the condition is True.
+else : Executes when the condition is False.
+
+a = 22
+
+if a > 9:
+    print("Greater")
+else:
+    print("Smaller or equal")
+
+Output: Greater
+
+
+4. IF-ELIF-ELSE LADDER
+--------------------------------------------------
+
+elif means "else if".
+
+Used to check multiple conditions.
+
+Syntax:
+
+if condition1:
+    # code
+elif condition2:
+    # code
+elif condition3:
+    # code
+else:
+    # code
+
+Example:
+
+marks = 85
+
+if marks >= 90:
+    print("Excellent")
+elif marks >= 80:
+    print("Grade A")
+elif marks >= 70:
+    print("Grade B")
+else:
+    print("Below Grade B")
+
+Output: Grade A
+
+Important:
+- There can be multiple elif statements.
+- Only the first matching block executes.
+- else executes if all conditions are False.
+- elif and else are optional.
+
+
+5. RELATIONAL OPERATORS
+--------------------------------------------------
+
+Used to compare two values.
+They return True or False.
+
+Operator    Meaning
+-----------------------------------------
+==          Equal to
+!=          Not equal to
+>           Greater than
+<           Less than
+>=          Greater than or equal to
+<=          Less than or equal to
+
+Examples:
+
+10 == 10    # True
+10 != 5     # True
+10 > 20     # False
+10 >= 10    # True
+5 <= 10     # True
+
+Note:
+=  : Assignment operator
+== : Equality operator
+
+
+6. LOGICAL OPERATORS
+--------------------------------------------------
+
+A. and
+Returns True if both conditions are True.
+
+age = 20
+print(age >= 18 and age <= 60)  # True
+
+B. or
+Returns True if at least one condition is True.
+
+print(10 > 5 or 10 < 5)         # True
+
+C. not
+Reverses the Boolean value.
+
+print(not True)                 # False
+print(not False)                # True
+
+
+TRUTH TABLE:
+
+A       B       A and B     A or B
+-----------------------------------------
+True    True    True        True
+True    False   False       True
+False   True    False       True
+False   False   False       False
+
+
+7. INDENTATION
+--------------------------------------------------
+
+Indentation defines a block of code in Python.
+Usually, four spaces are used.
+
+Correct:
+
+if 10 > 5:
+    print("Yes")
+
+Incorrect:
+
+if 10 > 5:
+print("Yes")
+
+Error: IndentationError
+
+
+8. MULTIPLE IF VS IF-ELIF
+--------------------------------------------------
+
+Multiple if:
+Every condition is checked independently.
+
+a = 20
+
+if a > 10:
+    print("A")
+if a > 15:
+    print("B")
+
+Output:
+A
+B
+
+If-elif:
+Only the first matching block executes.
+
+if a > 10:
+    print("A")
+elif a > 15:
+    print("B")
+
+Output:
+A
+
+
+9. MEMBERSHIP OPERATORS IN CONDITIONS
+--------------------------------------------------
+
+in     : Checks whether a value is present.
+not in : Checks whether a value is absent.
+
+names = ["Harry", "Sheetal", "Aman"]
+
+if "Harry" in names:
+    print("Name found")
+
+Output: Name found
+
+
+10. QUICK QUIZ
+--------------------------------------------------
+
+Check whether the user's age is 18 or above.
+
+age = int(input("Enter your age: "))
+
+if age >= 18:
+    print("Yes")
+else:
+    print("No")
+
+
+==================================================
+                 PRACTICE SET
+==================================================
+
+Q1. Find the greatest among four input numbers.
+
+Q2. Check whether a student has passed.
+    Requirements:
+    - Overall percentage must be at least 40%.
+    - Each subject must have at least 33%.
+    - Assume three subjects.
+
+Q3. Detect spam comments containing:
+    - Make a lot of money
+    - buy now
+    - subscribe this
+    - click this
+
+Q4. Check whether a username contains fewer
+    than 10 characters.
+
+Q5. Check whether a given name exists in a list.
+
+Q6. Calculate a student's grade:
+
+    90 - 100  : Ex
+    80 - <90  : A
+    70 - <80  : B
+    60 - <70  : C
+    50 - <60  : D
+    Below 50  : F
+
+Q7. Check whether a given post mentions Harry.
+
+
+==================================================
+                 QUICK REVISION
+==================================================
+
+if       : Checks a condition.
+elif     : Checks another condition.
+else     : Executes if all conditions fail.
+
+and      : Both conditions must be True.
+or       : At least one condition must be True.
+not      : Reverses the Boolean value.
+
+=        : Assignment
+==       : Equality comparison
+
+in       : Checks presence.
+not in   : Checks absence.
+
+Indentation is compulsory in Python.
+
+Multiple if : Multiple blocks can execute.
+If-elif     : Only the first matching block executes.
+
+==================================================
+                 END OF CHAPTER 6
+==================================================
